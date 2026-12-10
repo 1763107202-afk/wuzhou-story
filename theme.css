@@ -102,7 +102,7 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
 .leading-vessel {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:1.5rem 2.7rem;align-items:center;padding-bottom:clamp(.5rem,2.2vw,1.65rem);border-bottom:1px solid #54777e}
 .vessel img {width:100%;aspect-ratio:1.9;object-fit:cover;border-radius:.52rem 1.55rem .52rem .52rem;background:#1c4050}
 .leading-vessel img {aspect-ratio:1.6;border-radius:2.18rem .5rem .5rem .5rem;object-position:center 52%}
-.vessel:nth-child(7) img {object-fit:scale-down}
+.vessel-native-photo img {object-fit:scale-down}
 .vessel figcaption {padding-top:.73rem}
 .vessel figcaption h3 {font-family:var(--display);font-size:clamp(1.3rem,2.25vw,2rem)}
 .vessel.leading-vessel figcaption h3 {font-size:clamp(1.75rem,3.75vw,3.6rem)}
@@ -165,7 +165,6 @@ tbody tr:nth-child(even) {background:#f2f4ed}
   .site-facts,.lift-list {grid-template-columns:repeat(2,minmax(0,1fr))}
   .yard-photo:first-child img {aspect-ratio:1.65}
   .yard-spread,.production-grid,.vessel-spread {gap:1rem}
-  .vessel:nth-child(7) {grid-column:1/-1;max-width:38rem}
   .leading-vessel {gap:.24rem}
   .lift-grid {gap:.95rem}
   .lift-photo figcaption {text-align:left}
