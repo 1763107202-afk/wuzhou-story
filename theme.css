@@ -8,10 +8,8 @@
 }
 :lang(en) {--display:"Georgia","Times New Roman",serif;--body:"Segoe UI",Arial,sans-serif}
 *,*::before,*::after {box-sizing:border-box}
-html {scroll-behavior:smooth;scroll-padding-top:5.4rem}
+html {scroll-behavior:smooth;scroll-padding-top:calc(4.39rem + 2px)}
 body,h1,h2,h3,p,figure,dl,dd {margin:0}
-body[data-page="home"] {display:flex;flex-direction:column;min-height:100svh}
-body[data-page="home"] main {display:flex;flex:1;flex-direction:column}
 .home-hero {display:grid;flex:1}
 img {display:block;max-width:100%;height:auto}
 button,a {font:inherit;color:inherit}
@@ -111,8 +109,6 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
 .vessel .ship-spec {color:#f8ca91;font-weight:710;margin-top:.4rem}
 .leading-vessel .ship-spec {font-size:clamp(1.12rem,2.12vw,1.9rem)}
 .vessel figcaption p:last-child {margin-top:.3rem}
-.type-note {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:baseline;gap:.65rem 2rem;border-top:1px solid #54777e;padding-top:1.28rem;margin-top:2.5rem}
-.type-note h3 {color:#ffdab0}
 .delivery {border-left:1px solid var(--line);padding-left:clamp(1rem,3.8vw,3.5rem)}
 .delivery strong {display:block;font:700 clamp(3rem,6.4vw,5.8rem)/1.03 var(--display);color:#963f2a}
 .delivery small {color:var(--ink)}
@@ -153,6 +149,7 @@ tbody tr:nth-child(even) {background:#f2f4ed}
 .foot a:hover {color:#fee3c1}
 .revealed {animation:heading-in .65s var(--ease) both}
 @media(max-width:780px) {
+  html {scroll-padding-top:calc(3.6rem + 2px)}
   .header-inner {min-height:3.6rem}
   .header-inner nav {gap:.62rem;font-size:.86rem}
   .hero-inner {min-height:33rem;align-items:start;padding-block:3.1rem 6.4rem}
@@ -164,7 +161,7 @@ tbody tr:nth-child(even) {background:#f2f4ed}
   .chapter-nav {justify-content:flex-start}
   .chapter-nav a {font-size:.87rem;padding:.5rem 0}
   .section {padding-block:2.8rem}
-  .heading-pair,.lift-grid,.leading-vessel,.type-note,.quality,.project-feature,.contact-inner {grid-template-columns:1fr}
+  .heading-pair,.lift-grid,.leading-vessel,.quality,.project-feature,.contact-inner {grid-template-columns:1fr}
   .site-facts,.lift-list {grid-template-columns:repeat(2,minmax(0,1fr))}
   .yard-photo:first-child img {aspect-ratio:1.65}
   .yard-spread,.production-grid,.vessel-spread {gap:1rem}
@@ -190,5 +187,44 @@ tbody tr:nth-child(even) {background:#f2f4ed}
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
   *,*::before,*::after {animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+
+
+
+body > main .home-hero .hero-inner {min-height:clamp(33rem,calc(100svh - 4.4rem),57rem)}
+.home-hero .action span {transform:translateY(-.1rem) rotate(135deg)}
+.profile-hero .hero-inner {min-height:clamp(19rem,32vw,30.8rem)}
+.profile-hero .hero-copy h2 {font-size:clamp(2.8rem,7vw,6.1rem)}
+.profile-hero .hero-photo img {animation:none;object-position:center 49%}
+.profile-hero .hero-copy {animation:none}
+
+.product-range {
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.25rem,4vw,4.2rem);
+ margin:0 0 clamp(1.8rem,4vw,3.5rem);border-top:1px solid #617e88;
+}
+.product-range > div {
+ display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:.25rem .8rem;
+ border-bottom:1px solid #54737f;padding:.66rem 0;
+}
+.product-range dt {color:#dce8e8;font-weight:640}
+.product-range dd {font-size:.93rem;color:#f7c991;text-align:right}
+.type-photos {grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.3rem,3.5vw,3rem);padding-bottom:clamp(1.3rem,3.2vw,2.8rem);border-bottom:1px solid #54777e}
+.type-photo img {width:100%;aspect-ratio:1.9;object-fit:cover;border-radius:.55rem 1.5rem .55rem .55rem}
+.type-photo figcaption {padding-top:.74rem}
+.type-photo h3 {font-family:var(--display);font-size:clamp(1.3rem,2.25vw,2rem)}
+.type-photo .ship-example {font-size:.87rem;color:#b9d0d3;margin-bottom:.37rem}
+.type-photo figcaption p:not(.ship-example) {margin-top:.34rem}
+.type-photo .ship-spec {color:#f8ca91;font-size:1.12rem;font-weight:700}
+.type-photo .photo-credit {font-size:.77rem;color:#c6dadd}
+.photo-credit a {text-decoration:underline;text-underline-offset:.18em}
+@media(max-width:780px) {
+ body > main .home-hero .hero-inner {min-height:clamp(31rem,calc(100svh - 3.65rem),43rem)}
+ .product-range {grid-template-columns:1fr}
+ .type-photos {gap:1.1rem}
+}
+@media(max-width:480px) {
+ .type-photos {grid-template-columns:1fr;gap:1.5rem}
+ .product-range > div {grid-template-columns:1fr minmax(0,.85fr)}
+ .product-range dt,.product-range dd {font-size:.88rem}
 }
 
