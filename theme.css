@@ -66,10 +66,10 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
 .site-facts dt,.lift-list dt {font-size:.94rem;color:var(--muted)}
 .site-facts dd {font:700 clamp(1.85rem,4.3vw,4.3rem)/1.2 var(--display);letter-spacing:-.03em}
 .site-facts dd small,.delivery small {font:680 clamp(.78rem,1.25vw,1.03rem)/1.18 var(--body);letter-spacing:0}
-.yard-spread {display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(.85rem,2vw,1.65rem);margin-top:.95rem}
-.yard-photo img {width:100%;aspect-ratio:1.7;object-fit:cover;border-radius:.55rem 1.48rem .55rem .55rem}
-.yard-photo:first-child img {object-position:center 57%;border-radius:.72rem 2.4rem .72rem .72rem}
-.yard-photo:nth-child(2) img {object-fit:contain;background:#dfe8de}
+.yard h2 {margin-bottom:clamp(1.35rem,3vw,2.65rem)}
+.yard-spread {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.05rem,2.5vw,2rem) clamp(.85rem,2vw,1.65rem);margin-top:.95rem}
+.yard-photo img {width:100%;aspect-ratio:2.03;object-fit:cover;border-radius:.55rem 1.48rem .55rem .55rem}
+.yard-photo:first-child img {object-position:center 62%}
 .yard-photo figcaption,.lift-photo figcaption {margin-top:.49rem;font-size:.9rem;color:var(--muted)}
 .lifting {background:linear-gradient(115deg,#122e40,#245360);color:var(--light)}
 .lift-grid {display:grid;grid-template-columns:.8fr 1.22fr;gap:1.35rem clamp(1.5rem,5vw,6.9rem);align-items:center;padding-block:clamp(2.85rem,6.5vw,6.3rem)}
@@ -85,6 +85,7 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
 .lift-list dd span {display:block;color:#e0ede9;font-size:.89rem;font-weight:400}
 .production-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem clamp(1rem,3.4vw,3.7rem);list-style:none;padding:0;margin:0}
 .production-grid img {width:100%;aspect-ratio:2.15;object-fit:cover;border-radius:.52rem .52rem 1.75rem .52rem}
+.assembly-stage img {object-position:center 61%}
 .production-grid figcaption {margin-top:.8rem}
 .production-grid h3 {margin-bottom:.32rem}
 .fleet-section {background:#102d3e;color:var(--light)}
@@ -114,8 +115,7 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
 .contact-links>div {display:grid;grid-template-columns:3.6rem 1fr;align-items:baseline;padding:.3rem 0;border-bottom:1px solid #56747f}
 .contact-links dt {color:#e2ecea}
 .contact-links dd {color:#ffdbad;overflow-wrap:anywhere}
-.contact-links a,.text-link {text-decoration:underline;text-underline-offset:.19em}
-.text-link {display:inline-block;margin-top:1.07rem;color:#ffdbad}
+.contact-links a {text-decoration:underline;text-underline-offset:.19em}
 .contact-links button {padding:.18rem .5rem;border:1px solid #86a3a4;border-radius:.45rem;color:#ffe1ba;background:transparent;font-size:.85rem}
 .contact-links button:hover {background:#2a4d5b}
 .contact .copy-status {margin:0;min-height:1.2rem;font-size:.8rem}
@@ -139,7 +139,6 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
   .section {padding-block:2.8rem}
   .heading-pair,.lift-grid,.leading-vessel,.contact-inner {grid-template-columns:1fr}
   .site-facts,.lift-list {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .yard-photo:first-child img {aspect-ratio:1.65}
   .yard-spread,.production-grid,.vessel-spread {gap:1rem}
   .leading-vessel {gap:.24rem}
   .lift-grid {gap:.95rem}
@@ -152,7 +151,6 @@ h3 {font-size:clamp(1.12rem,1.86vw,1.6rem);line-height:1.3}
   .hero .hero-business {max-width:25ch}
   .hero-inner {min-height:min(35rem,80svh)}
   .yard-spread,.production-grid,.vessel-spread {grid-template-columns:1fr}
-  .yard-photo:first-child img {border-radius:.55rem 1.5rem .55rem .55rem}
   .lift-list dd {font-size:1.04rem}
   .contact address {padding-left:.85rem}
   .foot-inner div {gap:1rem}
@@ -230,8 +228,6 @@ body > main .home-hero .hero-inner {min-height:clamp(33rem,calc(100svh - 4.4rem)
 }
 
 
-.yard-photo-wide {grid-column:1/-1}
-.yard-photo-wide img {aspect-ratio:3.42;object-position:center}
 .preparation-stage,.line-stage {grid-column:1/-1}
 .preparation-stage figure {
  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
@@ -248,8 +244,6 @@ body > main .home-hero .hero-inner {min-height:clamp(33rem,calc(100svh - 4.4rem)
 .line-stage .t-section-photos figure:nth-child(2) img {object-position:67% 51%}
 .line-stage figcaption {margin-top:.55rem;font-weight:680}
 .product-range>div:last-child {grid-column:1/-1}
-.fleet-section .photo-credit {font-size:.78rem;color:#c6dadd;margin-top:1.7rem}
-.photo-credit a {text-decoration:underline;text-underline-offset:.18em}
 .records .heading-pair {margin-bottom:0}
 .contact h3 {margin-top:1.25rem;color:#f7e4ce}
 @media(max-width:700px) {
